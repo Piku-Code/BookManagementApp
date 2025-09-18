@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #A3CEF1 0%, #FFFFFF 100%);
+    min-height: 100vh;
+    color: #333;
+  }
+}
+
+@layer components {
+  .btn-soft {
+    @apply bg-gradient-to-r from-pastelMint to-pastelPeach text-white font-medium px-4 py-2 rounded-lg shadow-soft hover:shadow-softLg transition-all duration-300 transform hover:scale-105;
+  }
+
+  .card {
+    @apply bg-white bg-opacity-80 backdrop-blur-sm rounded-xl shadow-soft p-6 border border-pastelLavender;
+  }
+
+  .input-soft {
+    @apply border-2 border-pastelLavender rounded-lg p-3 focus:border-softBlue focus:ring-2 focus:ring-softBlue transition-all duration-300;
+  }
+}
